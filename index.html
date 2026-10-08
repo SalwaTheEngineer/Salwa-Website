@@ -3,304 +3,205 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salwa Shuman | CS Portfolio</title>
+    <title>Salwa Shuman | Portfolio</title>
     <meta
       name="description"
-      content="Salwa Shuman, CS master's student at Northeastern University. Portfolio of AI projects, interactive tools, and 3D animation work."
+      content="Salwa Shuman — Software Engineer, Professional UX/UI Designer."
     >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://salwashuman.com/">
-    <meta property="og:title" content="Salwa Shuman | CS Portfolio">
-    <meta
-      property="og:description"
-      content="Salwa Shuman, CS master's student at Northeastern University. Portfolio of AI projects, interactive tools, and 3D animation work."
-    >
-    <meta property="og:image" content="https://salwashuman.com/ninebynine-new.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Salwa Shuman | CS Portfolio">
-    <meta
-      name="twitter:description"
-      content="Salwa Shuman, CS master's student at Northeastern University. Portfolio of AI projects, interactive tools, and 3D animation work."
-    >
-    <meta name="twitter:image" content="https://salwashuman.com/ninebynine-new.png">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+    <meta property="og:title" content="Salwa Shuman | Portfolio">
+    <meta property="og:description" content="Salwa Shuman — Software Engineer, Professional UX/UI Designer.">
+    <link rel="stylesheet" href="style.css?v=23">
   </head>
   <body>
-
-      <!-- Main terminal -->
-      <main id="terminal">
-        <header class="terminal-tab-bar">
-          <nav class="terminal-tabs" aria-label="Site sections">
-            <a href="#hero" class="terminal-tab terminal-tab--welcome active">README.md</a>
-            <a href="#projects" class="terminal-tab terminal-tab--projects">Projects.css</a>
-            <a href="#animations" class="terminal-tab terminal-tab--animations">Animations.css</a>
-            <a href="#contact" class="terminal-tab terminal-tab--contact">Contact.js</a>
-          </nav>
-        </header>
-        <div class="line-gutter" id="line-gutter" aria-hidden="true"></div>
-        <div class="terminal-content">
-
-        <section id="hero">
+    <header class="site-top">
+      <span>Portfolio 2026</span>
+      <nav aria-label="Contact">
+        <a href="mailto:Salwashuman78@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/salwa-shuman/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/SalwaTheEngineer" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <div class="hero-text">
           <h1>Salwa Shuman</h1>
-          <p class="hero-tagline" aria-live="polite">
-            <span class="typewriter-line">
-              <span class="typewriter-prompt">&gt;</span>
-              <span class="typewriter-content">
-                <span id="typewriter-text"><span class="typewriter-l">Welcome to my portfolio!</span><br><span class="typewriter-l">Enjoy your stay :D</span></span><span class="typewriter-cursor" aria-hidden="true"></span>
-              </span>
-            </span>
+          <p class="hero-subtitle">SWE &ndash; Professional UX/UI Designer</p>
+          <p class="hero-about">
+            I design the app, then I build it. Three of them are live on the
+            App Store.
           </p>
-        </section>
-    
-        <section id="about">
-          <div class="about-box">
-            <div class="about-bar">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <span class="about-filename">about_me.txt</span>
-            </div>
-            <div class="about-content">
-              <div class="about-profile">
-                <div class="about-profile-text">
-                  <p class="about-profile-desc">
-                    <span class="about-role">Software Engineer</span>
-                    <span class="about-role">AI Product Engineer</span>
-                    <span class="about-role">UI/UX Designer</span>
-                  </p>
-                  <div class="about-featured">
-                    <p class="about-featured-heading">
-                      <span class="about-featured-label">Featured</span>
-                    </p>
-                    <p class="about-featured-project">
-                      <a href="https://9by9.org" target="_blank" rel="noopener noreferrer">Nine by Nine</a>
-                      <span class="about-featured-desc">: play it live</span>
-                    </p>
-                  </div>
-                </div>
-                <img class="about-profile-photo" src="salwa-profile.png" alt="Salwa Shuman">
-              </div>
-            </div>
-          </div>
-
-          <div class="about-box about-box--connect">
-            <div class="about-bar">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <span class="about-filename">connect.sh</span>
-            </div>
-            <div class="about-content">
-              <p class="social-intro">> find me here</p>
-              <div class="social-links">
-                <a
-                  href="https://github.com/SalwaTheEngineer"
-                  class="social-link social-link--github"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub profile"
-                >
-                  <svg class="social-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                    <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                  </svg>
-                  <span>GitHub</span>
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/salwa-shuman/"
-                  class="social-link social-link--linkedin"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn profile"
-                >
-                  <svg class="social-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                    <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 114.127 0 2.062 2.062 0 01-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                  </svg>
-                  <span>LinkedIn</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-    
-        <section id="projects">
-          <h2>> Projects</h2>
-          <div class="project-grid">
-
-            <!-- Helm — Islamic dream interpretation app -->
-            <article class="project-card project-card--tile project-card--tile-mobile">
-              <figure class="project-display">
-                <a href="https://testflight.apple.com/join/uRJFShta" target="_blank" rel="noopener noreferrer" aria-label="Join Helm on TestFlight">
-                  <img src="helm-splash.jpg" alt="Helm app icon">
-                </a>
-              </figure>
-              <div class="card-main">
-                <h3>Helm</h3>
-                <p>
-                  AI dream interpretation grounded in Islamic sources (Ibn Sirin,
-                  Al-Kafi, and the Qur'an), surfaced through a RAG pipeline for
-                  real, everyday reflection.
-                </p>
-                <ul class="tech-stack" aria-label="Tech stack">
-                  <li>React Native</li>
-                  <li>FastAPI</li>
-                  <li>RAG</li>
-                  <li>Claude</li>
-                </ul>
-                <div class="project-status">
-                  <span class="badge">testflight beta</span>
-                </div>
-                <a href="https://testflight.apple.com/join/uRJFShta" target="_blank" rel="noopener noreferrer">join beta →</a>
-              </div>
-            </article>
-
-            <!-- Umrah VR Simulation -->
-            <article class="project-card project-card--tile">
-              <figure class="project-display">
-                <img src="umrah-vr.png" alt="Umrah VR Simulation thumbnail">
-              </figure>
-              <div class="card-main">
-                <h3>Umrah VR Simulation</h3>
-                <p>
-                  A virtual VR simulation of the Umrah pilgrimage,
-                  built for immersive learning and exploration.
-                </p>
-                <ul class="tech-stack" aria-label="Tech stack">
-                  <li>Unity</li>
-                  <li>C#</li>
-                  <li>VR</li>
-                  <li>Maya</li>
-                </ul>
-                <div class="project-status">
-                  <span class="badge">unreleased</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- Nine by Nine: Sudoku, N Queens, and Nonograms -->
-            <article class="project-card project-card--tile">
-              <figure class="project-display">
-                <a href="https://9by9.org" target="_blank" rel="noopener noreferrer" aria-label="Open Nine by Nine website">
-                  <img src="ninebynine-home.jpg" alt="Nine by Nine homepage showing the Sudoku, N Queens, and Nonograms games">
-                </a>
-              </figure>
-              <div class="card-main">
-                <h3>Nine by Nine</h3>
-                <p>
-                  Three classic constraint-satisfaction puzzles (Sudoku, N Queens, and
-                  Nonograms) playable by hand, then replayed step-by-step in Watch
-                  Algorithm mode: one tested square, one accepted move, one backtrack at a time.
-                </p>
-                <ul class="tech-stack" aria-label="Tech stack">
-                  <li>JavaScript</li>
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>CSP</li>
-                </ul>
-                <a href="https://9by9.org" target="_blank" rel="noopener noreferrer">play now →</a>
-              </div>
-            </article>
-
-            <!-- Open slot for the next project -->
-            <article class="project-card project-card--tile project-card--placeholder">
-              <div class="project-display project-display--empty" aria-hidden="true">
-                <span class="placeholder-icon">◌</span>
-              </div>
-              <div class="card-main">
-                <h3>More soon</h3>
-                <p>Another project is in the works. Check back soon.</p>
-              </div>
-            </article>
-
-          </div>
-        </section>
-
-        <section id="animations">
-          <h2>> Animations</h2>
-          <div class="about-box animations-box">
-            <div class="about-bar">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <span class="about-filename">animations.css</span>
-            </div>
-            <div class="about-content">
-              <p class="animations-intro">> All animations created using Maya</p>
-              <div class="animations-grid">
-                <div class="animation-slot">
-                  <p class="animation-slot-label">animation_01</p>
-                  <div class="animation-slot-preview animation-slot-preview--embed">
-                    <iframe
-                      src="https://www.youtube.com/embed/m5CtSrc6G8Q"
-                      title="Animation 01"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allowfullscreen
-                      loading="lazy"
-                    ></iframe>
-                  </div>
-                  <a
-                    class="animation-slot-link"
-                    href="https://www.youtube.com/watch?v=m5CtSrc6G8Q"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >watch on youtube →</a>
-                </div>
-                <div class="animation-slot">
-                  <p class="animation-slot-label">animation_02</p>
-                  <div class="animation-slot-preview animation-slot-preview--embed">
-                    <iframe
-                      src="https://www.youtube.com/embed/QNbTkNnrlZg"
-                      title="Animation 02"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allowfullscreen
-                      loading="lazy"
-                    ></iframe>
-                  </div>
-                  <a
-                    class="animation-slot-link"
-                    href="https://www.youtube.com/watch?v=QNbTkNnrlZg"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >watch on youtube →</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="contact">
-          <h2>> Contact</h2>
-          <div class="contact-box">
-            <p class="contact-intro">> send a message, it goes straight to my inbox.</p>
-            <form id="contact-form" class="contact-form" novalidate>
-              <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <div class="form-field">
-                <label for="contact-name">name</label>
-                <input type="text" id="contact-name" name="name" required autocomplete="name">
-              </div>
-              <div class="form-field">
-                <label for="contact-email">email</label>
-                <input type="email" id="contact-email" name="email" required autocomplete="email">
-              </div>
-              <div class="form-field">
-                <label for="contact-message">message</label>
-                <textarea id="contact-message" name="message" rows="5" required></textarea>
-              </div>
-              <button type="submit" class="contact-submit">send →</button>
-              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-            </form>
-            <p class="contact-alt">
-              or email me at
-              <a href="mailto:Salwashuman78@gmail.com">Salwashuman78@gmail.com</a>
-            </p>
-          </div>
-        </section>
-
+          <p class="app-label">Apps I've worked on</p>
+          <ul class="app-icons" aria-label="Apps I have worked on">
+            <li>
+              <a href="https://apps.apple.com/us/app/helm-islamic-dream-interpreter/id6788601821" target="_blank" rel="noopener noreferrer">
+                <img src="icons/helm.png" alt="" width="360" height="360">
+                <span class="app-name">Helm</span>
+                <span class="app-pop">
+                  <span class="app-pop-card">
+                    <strong>Helm</strong>
+                    <em>Islamic dream interpreter</em>
+                    <span class="app-pop-desc">Type or speak a dream and get an interpretation grounded in Islamic sources.</span>
+                    <span class="app-pop-cta">Open in the App Store</span>
+                  </span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="https://apps.apple.com/us/app/the-golden-opportunities/id6804569500" target="_blank" rel="noopener noreferrer">
+                <img src="icons/tgo.png" alt="" width="360" height="360">
+                <span class="app-name">TGO</span>
+                <span class="app-pop">
+                  <span class="app-pop-card">
+                    <strong>The Golden Opportunities</strong>
+                    <em>Umrah and Ziyara trip companion</em>
+                    <span class="app-pop-desc">Daily itinerary, prayer times, duas and Tawaf counters for travellers, all available offline.</span>
+                    <span class="app-pop-cta">Open in the App Store</span>
+                  </span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="https://apps.apple.com/us/app/deen-learn-shia-islam-with-ai/id6762211567" target="_blank" rel="noopener noreferrer">
+                <img src="icons/deen.png" alt="" width="360" height="360">
+                <span class="app-name">Deen</span>
+                <span class="app-pop">
+                  <span class="app-pop-card">
+                    <strong>Deen</strong>
+                    <em>Learn Shia Islam with AI</em>
+                    <span class="app-pop-desc">Structured lessons plus an AI assistant that answers from verified sources, always cited.</span>
+                    <span class="app-pop-cta">Open in the App Store</span>
+                  </span>
+                </span>
+              </a>
+            </li>
+          </ul>
         </div>
-      </main>
+        <figure class="phone">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-island" aria-hidden="true"></div>
+              <div class="phone-status" aria-hidden="true">
+                <span class="phone-time">9:41</span>
+                <span class="phone-status-icons">
+                  <svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="0.7"/><rect x="5" y="5.5" width="3" height="6.5" rx="0.7"/><rect x="10" y="3" width="3" height="9" rx="0.7"/><rect x="15" y="0" width="3" height="12" rx="0.7"/></svg>
+                  <svg viewBox="0 0 16 12" width="16" height="12"><path d="M8 9.2a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8ZM3.6 7.3a6.2 6.2 0 0 1 8.8 0l-1.3 1.3a4.4 4.4 0 0 0-6.2 0L3.6 7.3ZM.7 4.4a10.3 10.3 0 0 1 14.6 0L14 5.7a8.5 8.5 0 0 0-12 0L.7 4.4Z"/></svg>
+                  <svg viewBox="0 0 27 12" width="27" height="12"><rect x="0.5" y="0.5" width="23" height="11" rx="3.2" fill="none" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="20" height="8" rx="1.8"/><path d="M25 4v4c.8-.3 1.5-1.1 1.5-2S25.800 4.300 25 4Z" opacity="0.45"/></svg>
+                </span>
+              </div>
+              <div class="phone-nav" aria-hidden="true">
+                <span class="phone-back">
+                  <svg viewBox="0 0 12 20" width="12" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2 2 10l8 8"/></svg>
+                  Recents
+                </span>
+                <span class="phone-action">Edit</span>
+              </div>
+              <button class="phone-photo" type="button" aria-label="Open photo">
+                <img
+                  class="hero-photo"
+                  src="salwa-profile.jpg"
+                  alt="Salwa Shuman"
+                  width="907"
+                  height="1200"
+                >
+              </button>
+              <div class="phone-strip" aria-hidden="true">
+                <img src="umrah-vr.png" alt="">
+                <img src="ninebynine-home.jpg" alt="">
+                <img class="is-current" src="salwa-profile.jpg" alt="">
+                <img src="helm-splash.jpg" alt="">
+                <img src="icons/deen.png" alt="">
+              </div>
+              <div class="phone-toolbar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0L8 7m4-4 4 4M7 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.500-4.600-7.500-10A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.900c0 5.400-7.500 10-7.500 10Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.600" r="0.6" fill="currentColor"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.500h16M9.500 6.500V4.500h5v2M6 6.500l1 13a1.500 1.500 0 0 0 1.500 1.400h7A1.500 1.500 0 0 0 17 19.500l1-13M10 10.500v6.500M14 10.500v6.500"/></svg>
+              </div>
+              <div class="phone-home" aria-hidden="true"></div>
+              <div class="phone-caught" inert>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+                <p>Are you trying to go through my phone?</p>
+                <button class="phone-caught-back" type="button">Sorry, going back</button>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </section>
 
+      <a class="scroll-cue" href="#umrah">
+        <span>Scroll to see my other work!</span>
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.5 12.500 12 19l6.500-6.500"/></svg>
+      </a>
+
+      <section id="umrah" class="vr" aria-labelledby="umrah-heading">
+        <div class="vr-pin">
+          <div class="vr-text">
+            <p class="vr-label">VR project</p>
+            <h2 id="umrah-heading">Umrah VR Simulation</h2>
+            <p class="vr-desc">
+              A virtual reality walkthrough of the Umrah pilgrimage, built for
+              immersive learning and exploration.
+            </p>
+            <p class="vr-stack">Unity, C#, Maya</p>
+          </div>
+          <div class="vr-stage">
+            <img class="vr-fallback" src="umrah-vr.png" alt="Umrah VR Simulation title screen showing the Kaaba" width="1024" height="576" loading="lazy">
+            <canvas class="vr-canvas" role="img" aria-label="A VR headset showing the Umrah simulation, turning as you scroll"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section id="motion" class="motion" aria-labelledby="motion-heading">
+        <p class="vr-label">Made in Maya</p>
+        <h2 id="motion-heading">3D Animation</h2>
+
+        <div class="motion-grid">
+          <figure class="motion-item">
+            <div class="motion-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/m5CtSrc6G8Q"
+                title="11 Second Club Submission 2023"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <figcaption>
+              <strong>11 Second Club Submission</strong>
+              <span>Character animation, 2023</span>
+            </figcaption>
+          </figure>
+          <figure class="motion-item">
+            <div class="motion-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/QNbTkNnrlZg"
+                title="Audi R8 Introduction"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <figcaption>
+              <strong>Audi R8 Introduction</strong>
+              <span>Vehicle animation</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
     <script src="script.js"></script>
-    </body>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="vision.js?v=2"></script>
+  </body>
 </html>
