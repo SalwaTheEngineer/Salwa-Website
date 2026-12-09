@@ -1,16 +1,14 @@
 @font-face {
-  font-family: 'Melodrama-Bold';
-  src: url('fonts/Melodrama-Bold.woff2') format('woff2'),
-       url('fonts/Melodrama-Bold.woff') format('woff');
+  font-family: 'Bespoke-Bold';
+  src: url('fonts/BespokeSerif-Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Melodrama-Regular';
-  src: url('fonts/Melodrama-Regular.woff2') format('woff2'),
-       url('fonts/Melodrama-Regular.woff') format('woff');
+  font-family: 'Bespoke-Regular';
+  src: url('fonts/BespokeSerif-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
   font-style: normal;
@@ -30,11 +28,15 @@ html {
   --blue: #2f6fed;
   --brown: #4a3324;
   --ink: #0a0a0a;
-  --paper: #f6f2e9;
+  --paper: #f7f1e4;
 }
 
 body {
-  background: var(--paper);
+  /* A soft warm glow at the top, over a faint gold star lattice */
+  background:
+    radial-gradient(120% 60rem at 50% 0, rgba(255, 252, 244, 0.95), rgba(255, 252, 244, 0) 70%),
+    url('star-pattern.svg') repeat,
+    var(--paper);
   color: var(--ink);
   min-height: 100vh;
 }
@@ -45,7 +47,7 @@ body {
   justify-content: space-between;
   gap: 1rem;
   padding: 1.5rem clamp(1.25rem, 5vw, 4rem) 0;
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: 1.0625rem;
   letter-spacing: 0.02em;
 }
@@ -85,7 +87,7 @@ body {
   width: fit-content;
   margin: 0 auto;
   padding: 0.5rem 1rem 1.5rem;
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: 1.125rem;
   letter-spacing: 0.02em;
   color: var(--brown);
@@ -125,7 +127,7 @@ body {
 }
 
 #hero h1 {
-  font-family: 'Melodrama-Bold', 'Georgia', serif;
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
   text-transform: uppercase;
   font-size: clamp(2.75rem, 4vw + 1.5rem, 5.5rem);
   line-height: 1;
@@ -134,14 +136,14 @@ body {
 }
 
 .hero-subtitle {
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: clamp(1rem, 0.6vw + 0.85rem, 1.35rem);
   color: var(--ink);
   margin-top: 0.5rem;
 }
 
 .hero-about {
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: clamp(1.125rem, 0.5vw + 1rem, 1.4rem);
   line-height: 1.5;
   letter-spacing: 0.01em;
@@ -330,7 +332,7 @@ body {
 }
 
 .phone-caught p {
-  font-family: 'Melodrama-Bold', 'Georgia', serif;
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
   font-size: 9.6cqw;
   line-height: 1.08;
   letter-spacing: 0.01em;
@@ -414,7 +416,7 @@ body {
 /* App icons, laid out like an iOS home screen row */
 
 .app-label {
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: 1rem;
   letter-spacing: 0.02em;
   color: var(--brown);
@@ -432,7 +434,7 @@ body {
   margin-top: 0.75rem;
   padding: 1rem 1.25rem 0.8rem;
   border-radius: 1.9rem;
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 253, 248, 0.9);
   box-shadow: 0 0 0 1px rgba(10, 10, 10, 0.06), 0 14px 30px rgba(60, 45, 20, 0.08);
 }
 
@@ -625,14 +627,14 @@ body {
 }
 
 .vr-label {
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: 1rem;
   letter-spacing: 0.02em;
   color: var(--brown);
 }
 
 .vr h2 {
-  font-family: 'Melodrama-Bold', 'Georgia', serif;
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
   font-size: clamp(2.25rem, 2.6vw + 1.25rem, 4rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -641,7 +643,7 @@ body {
 }
 
 .vr-desc {
-  font-family: 'Melodrama-Regular', 'Georgia', serif;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
   font-size: clamp(1.125rem, 0.5vw + 1rem, 1.4rem);
   line-height: 1.5;
   letter-spacing: 0.01em;
@@ -703,6 +705,324 @@ body {
   display: none;
 }
 
+/* Project sections: robots, apps, websites, games */
+
+.work {
+  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 8vw, 9.5rem) 0;
+  scroll-margin-top: 1rem;
+}
+
+.work h2 {
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
+  font-size: clamp(2.25rem, 2.6vw + 1.25rem, 4rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: rgba(255, 253, 248, 0.9);
+  box-shadow: 0 0 0 1px rgba(10, 10, 10, 0.06), 0 14px 30px rgba(60, 45, 20, 0.08);
+}
+
+.work-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+.work-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9e2d3;
+  color: var(--brown);
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
+}
+
+.work-jameelat {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0185c;
+}
+
+.work-jameelat img {
+  position: absolute;
+  top: 18%;
+  height: 64%;
+  width: auto;
+  filter: brightness(0) invert(1);
+  transition: transform 0.25s ease;
+}
+
+.work-jameelat:hover img {
+  transform: scale(1.08);
+}
+
+.work-jameelat:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: -6px;
+}
+
+.work-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding: 1.1rem 1.25rem 1.35rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.work-body h3 {
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+}
+
+.work-kind {
+  font-size: 0.8125rem;
+  color: #6b6258;
+}
+
+.work-stack {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--brown);
+  margin-top: 0.35rem;
+}
+
+.work-link {
+  margin-top: 0.35rem;
+  font-weight: 600;
+  color: var(--brown);
+}
+
+/* The dock sits under the Apps heading, with room for its hover card */
+#apps {
+  padding-bottom: 8rem;
+}
+
+#apps .app-icons {
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+/* Jinn: a laptop whose lid follows the scroll */
+
+.lap {
+  height: 240vh;
+}
+
+.lap-pin {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  height: 100vh;
+  padding: 2rem clamp(1.25rem, 8vw, 9.5rem);
+  overflow: hidden;
+}
+
+.lap-text {
+  flex: 0 1 24rem;
+}
+
+.lap h2 {
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
+  font-size: clamp(2.25rem, 2.6vw + 1.25rem, 4rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+.lap-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.lap-stage {
+  flex: 1 1 0;
+  display: flex;
+  justify-content: center;
+  max-width: 44rem;
+  perspective: 1400px;
+}
+
+.laptop {
+  --w: min(100%, 30rem);
+  position: relative;
+  width: var(--w);
+  aspect-ratio: 16 / 10.4;
+  transform-style: preserve-3d;
+  transform: rotateX(-16deg);
+  /* The base hangs below the lid, so leave room for it */
+  margin-bottom: 8rem;
+}
+
+.lap-lid,
+.lap-base {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lap-lid {
+  bottom: 3px;
+  transform-origin: bottom;
+  transform-style: preserve-3d;
+  /* Open unless the script says otherwise, so it still shows without it */
+  transform: rotateX(var(--lid, 12deg));
+}
+
+.lap-screen,
+.lap-shell {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.9rem 0.9rem 0.15rem 0.15rem;
+  backface-visibility: hidden;
+}
+
+/* Thin black bezel inside a space black rim */
+.lap-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  border: 0.3rem solid #050506;
+  border-bottom-width: 0.8rem;
+  box-shadow: 0 0 0 2px #4a4a4f;
+  background: radial-gradient(circle at 50% 65%, #4a1f6b, #120a24 55%, #050309);
+  color: #f3e9ff;
+}
+
+.lap-notch {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 13%;
+  height: 0.7rem;
+  border-radius: 0 0 0.35rem 0.35rem;
+  background: #050506;
+  transform: translateX(-50%);
+}
+
+.lap-notch::after {
+  content: '';
+  position: absolute;
+  top: 0.15rem;
+  left: 50%;
+  width: 0.25rem;
+  height: 0.25rem;
+  border-radius: 50%;
+  background: #1d2b3a;
+  transform: translateX(-50%);
+}
+
+.lap-screen strong {
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-shadow: 0 0 24px rgba(190, 130, 255, 0.8);
+}
+
+.lap-screen span {
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
+  letter-spacing: 0.04em;
+}
+
+.lap-shell {
+  background: linear-gradient(160deg, #48484d, #232326);
+  box-shadow: inset 0 0 0 1px #5c5c62;
+  transform: rotateY(180deg);
+}
+
+.lap-base {
+  top: 100%;
+  transform-origin: top;
+  transform: rotateX(90deg);
+  border-radius: 0.3rem 0.3rem 1.1rem 1.1rem;
+  background: linear-gradient(#3a3a3f, #4b4b51);
+  box-shadow: inset 0 0 0 1px #66666d, 0 0 0 3px #2a2a2e;
+}
+
+/* The notch you lift the lid by */
+.lap-base::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 16%;
+  height: 3%;
+  border-radius: 0.4rem 0.4rem 0 0;
+  background: #1c1c1f;
+  transform: translateX(-50%);
+}
+
+.lap-keys {
+  position: absolute;
+  top: 7%;
+  left: 11%;
+  right: 11%;
+  height: 50%;
+  border-radius: 0.4rem;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(100% / 13 - 3px), #050506 0 calc(100% / 13)),
+    repeating-linear-gradient(transparent 0 calc(100% / 6 - 3px), #050506 0 calc(100% / 6)),
+    #17171a;
+  box-shadow: 0 0 0 4px #050506;
+}
+
+.lap-speaker {
+  position: absolute;
+  top: 7%;
+  width: 6%;
+  height: 50%;
+  background: radial-gradient(circle, #141416 1px, transparent 1.4px) 0 0 / 4px 4px;
+}
+
+.lap-speaker-left {
+  left: 2.5%;
+}
+
+.lap-speaker-right {
+  right: 2.5%;
+}
+
+.lap-pad {
+  position: absolute;
+  bottom: 6%;
+  left: 29%;
+  right: 29%;
+  height: 33%;
+  border-radius: 0.5rem;
+  background: #44444a;
+  box-shadow: inset 0 0 0 1px #5e5e65;
+}
+
 /* 3D animation work */
 
 .motion {
@@ -710,7 +1030,7 @@ body {
 }
 
 .motion h2 {
-  font-family: 'Melodrama-Bold', 'Georgia', serif;
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
   font-size: clamp(2.25rem, 2.6vw + 1.25rem, 4rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -813,6 +1133,35 @@ body {
     align-self: stretch;
     aspect-ratio: auto;
     min-height: 0;
+  }
+
+  .work {
+    padding: 3rem 1.25rem 0;
+  }
+
+  #apps {
+    padding-bottom: 8rem;
+  }
+
+  .lap-pin {
+    flex-direction: column;
+    justify-content: center;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .lap-stage {
+    flex: 0 0 auto;
+    align-self: stretch;
+  }
+
+  .laptop {
+    --w: min(86%, 22rem);
+    margin-bottom: 6rem;
+  }
+
+  .lap-text {
+    flex: 0 0 auto;
+    align-self: flex-start;
   }
 
   .motion {
