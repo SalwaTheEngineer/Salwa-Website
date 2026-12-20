@@ -755,25 +755,52 @@ body {
   font-family: 'Bespoke-Regular', 'Georgia', serif;
 }
 
+.work-photo {
+  overflow: hidden;
+  background: #fff;
+}
+
+.work-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.work-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  overflow: hidden;
+  background: #f7f1e4;
+}
+
+.work-pair img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  min-height: 0;
+}
+
 .work-jameelat {
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #e0185c;
+  overflow: hidden;
+  background: #f7f1e4;
 }
 
 .work-jameelat img {
-  position: absolute;
-  top: 18%;
-  height: 64%;
-  width: auto;
-  filter: brightness(0) invert(1);
-  transition: transform 0.25s ease;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.4s ease;
 }
 
 .work-jameelat:hover img {
-  transform: scale(1.08);
+  transform: scale(1.03);
 }
 
 .work-jameelat:focus-visible {
@@ -822,6 +849,90 @@ body {
 
 #apps .app-icons {
   margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+/* Three iPhones showing each app's home screen */
+.app-phones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.app-phone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  width: clamp(9rem, 24vw, 16rem);
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-phone-body {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 19.5;
+  padding: 3.5%;
+  border-radius: 14% / 6.5%;
+  background: #1b1b1d;
+  box-shadow:
+    inset 0 0 0 2px #3a3a3e,
+    0 1.5rem 3rem -1rem rgba(0, 0, 0, 0.45);
+  transition: transform 0.35s ease;
+}
+
+.app-phone-body img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 11% / 5.2%;
+}
+
+.app-phone .app-phone-body { transform: rotate(4deg); }
+.app-phone:nth-child(2) .app-phone-body { transform: translateY(-1.5rem); }
+
+.app-phone:hover .app-phone-body { transform: rotate(4deg) translateY(-0.6rem); }
+.app-phone:nth-child(2):hover .app-phone-body { transform: translateY(-2.1rem); }
+
+.app-phone:focus-visible { outline: 2px solid var(--blue); outline-offset: 6px; border-radius: 1rem; }
+
+.app-phone-cap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.app-phone-cap img {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 22%;
+  box-shadow: 0 0.4rem 1rem -0.3rem rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 600px) {
+  .app-phones {
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 2rem 1.25rem 0.5rem;
+    margin-inline: -1.25rem;
+  }
+  .app-phone { flex: 0 0 62%; scroll-snap-align: center; }
+  .app-phone:nth-child(2) .app-phone-body,
+  .app-phone:nth-child(2):hover .app-phone-body { transform: rotate(4deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-phone-body { transition: none; }
 }
 
 /* Jinn: a laptop whose lid follows the scroll */
