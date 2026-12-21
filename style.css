@@ -1368,7 +1368,7 @@ body {
 
 .bts-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
   gap: 1rem;
   margin-top: 1.5rem;
 }
@@ -1377,7 +1377,7 @@ body {
 .bts-item video {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: 1rem;
   background: #1b1b1d;
