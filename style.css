@@ -1283,3 +1283,109 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Umrah VR: behind-the-scenes button and gallery */
+
+.bts-open {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.3rem;
+  border: 1.5px solid var(--brown);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--brown);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.bts-open:hover {
+  background: var(--brown);
+  color: var(--paper);
+}
+
+.bts-open:focus-visible,
+.bts-close:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.bts {
+  width: min(62rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 3rem);
+  margin: auto;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: none;
+  border-radius: 1.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.bts::backdrop {
+  background: rgba(20, 14, 8, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.bts-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.bts-head h2 {
+  font-family: 'Bespoke-Bold', 'Georgia', serif;
+  font-size: clamp(1.5rem, 1.5vw + 1rem, 2.25rem);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.bts-close {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  background: rgba(74, 51, 36, 0.1);
+  color: var(--brown);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.bts-empty {
+  margin-top: 1.25rem;
+  font-family: 'Bespoke-Regular', 'Georgia', serif;
+  font-size: 1.1rem;
+  color: var(--brown);
+}
+
+.bts:has(.bts-grid > *) .bts-empty {
+  display: none;
+}
+
+.bts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.bts-item img,
+.bts-item video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 1rem;
+  background: #1b1b1d;
+}
+
+.bts-item figcaption {
+  margin-top: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.875rem;
+  color: var(--brown);
+}

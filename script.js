@@ -39,3 +39,18 @@ window.addEventListener('scroll', setLid, { passive: true });
 window.addEventListener('resize', setLid);
 reducedMotion.addEventListener('change', setLid);
 setLid();
+
+// Umrah VR behind-the-scenes gallery
+(function () {
+  var dialog = document.getElementById('umrah-bts');
+  var open = document.querySelector('.bts-open');
+  if (!dialog || !open || typeof dialog.showModal !== 'function') return;
+  open.addEventListener('click', function () { dialog.showModal(); });
+  dialog.querySelector('.bts-close').addEventListener('click', function () { dialog.close(); });
+  // Click on the backdrop closes it
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  // Stop any playing video when it closes
+  dialog.addEventListener('close', function () {
+    dialog.querySelectorAll('video').forEach(function (v) { v.pause(); });
+  });
+})();

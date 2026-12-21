@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://salwashuman.com/">
     <meta property="og:title" content="Salwa Shuman | Portfolio">
     <meta property="og:description" content="Salwa Shuman — Software Engineer, Professional UX/UI Designer.">
-    <link rel="stylesheet" href="style.css?v=35">
+    <link rel="stylesheet" href="style.css?v=36">
   </head>
   <body>
     <header class="site-top">
@@ -140,7 +140,7 @@
             <span class="app-phone-cap"><img src="icons/tgo.png" alt="" width="360" height="360">TGO</span>
           </a>
           <a class="app-phone" href="https://apps.apple.com/us/app/deen-learn-shia-islam-with-ai/id6762211567" target="_blank" rel="noopener noreferrer">
-            <span class="app-phone-body"><img src="screens/deen.jpg" alt="Deen app home screen: Ask Deen input, suggested questions, Quiz, Hikmah, Library and Settings shortcuts, and a Hikmah Tree lesson with progress" width="600" height="1300" loading="lazy"></span>
+            <span class="app-phone-body"><img src="screens/deen.jpg" alt="Deen app home screen: Ask Deen input, suggested questions, Quiz, Hikmah, Library and Settings shortcuts, a Hikmah Tree lesson with progress and the daily quiz" width="600" height="1300" loading="lazy"></span>
             <span class="app-phone-cap"><img src="icons/deen.png" alt="" width="360" height="360">Deen</span>
           </a>
         </div>
@@ -201,6 +201,7 @@
               immersive learning and exploration.
             </p>
             <p class="vr-stack">Unity, C#, Maya</p>
+            <button type="button" class="bts-open" aria-haspopup="dialog" aria-controls="umrah-bts">See the behind the scenes</button>
           </div>
           <div class="vr-stage">
             <img class="vr-fallback" src="umrah-vr.png" alt="Umrah VR Simulation title screen showing the Kaaba" width="1024" height="576" loading="lazy">
@@ -208,6 +209,23 @@
           </div>
         </div>
       </section>
+
+      <!-- Umrah VR behind the scenes.
+           To add media, put files in images/umrah-bts/ and add one <figure> per item
+           inside .bts-grid. Pictures:
+             <figure class="bts-item"><img src="images/umrah-bts/name.jpg" alt="What it shows" loading="lazy"><figcaption>Caption</figcaption></figure>
+           Videos:
+             <figure class="bts-item"><video src="images/umrah-bts/name.mp4" controls playsinline preload="metadata"></video><figcaption>Caption</figcaption></figure>
+           The "coming soon" note hides itself once the grid has items. -->
+      <dialog id="umrah-bts" class="bts" aria-labelledby="umrah-bts-heading">
+        <div class="bts-head">
+          <h2 id="umrah-bts-heading">Umrah VR: Behind the scenes</h2>
+          <button type="button" class="bts-close" aria-label="Close behind the scenes">&times;</button>
+        </div>
+        <p class="bts-empty">Pictures and videos from building the simulation are coming soon.</p>
+        <div class="bts-grid">
+        </div>
+      </dialog>
 
       <section id="jinn" class="lap" aria-labelledby="jinn-heading">
         <div class="lap-pin">
@@ -273,7 +291,7 @@
         </div>
       </section>
     </main>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
     <script type="importmap">
       {
         "imports": {
