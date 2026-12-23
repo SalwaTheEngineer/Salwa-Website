@@ -1391,6 +1391,11 @@ body {
   color: var(--brown);
 }
 
+.hero-years {
+  margin-top: 0.25rem;
+  color: var(--brown);
+}
+
 /* Get a quote */
 .hero-quote,
 .contact-send {
