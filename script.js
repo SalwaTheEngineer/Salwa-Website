@@ -54,3 +54,46 @@ setLid();
     dialog.querySelectorAll('video').forEach(function (v) { v.pause(); });
   });
 })();
+
+// Quote form: opens the visitor's email app with the message filled in
+(function () {
+  const CONTACT_EMAIL = 'SalwaTheEngineer@gmail.com';
+  const form = document.querySelector('.contact-form');
+  if (!form) return;
+  const details = form.elements.details;
+  const error = form.querySelector('.contact-error');
+  const note = form.querySelector('.contact-note');
+
+  details.addEventListener('input', () => { error.hidden = true; });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!details.value.trim()) {
+      error.hidden = false;
+      details.focus();
+      return;
+    }
+    const data = new FormData(form);
+    const services = data.getAll('service').join(', ');
+    const name = data.get('name').trim();
+    const subject = 'Quote request' + (services ? ': ' + services : '');
+    const body = 'Hi Salwa,\r\n\r\n'
+      + (services ? 'I need: ' + services + '\r\n\r\n' : '')
+      + details.value.trim().replace(/\r?\n/g, '\r\n')
+      + (name ? '\r\n\r\n' + name : '');
+    window.location.href = 'mailto:' + CONTACT_EMAIL
+      + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    note.textContent = 'Press send in your email app to finish. If nothing opened, email me at ' + CONTACT_EMAIL + '.';
+  });
+
+  const copy = document.querySelector('.contact-copy');
+  if (navigator.clipboard) {
+    copy.hidden = false;
+    copy.addEventListener('click', () => {
+      navigator.clipboard.writeText(CONTACT_EMAIL).then(() => {
+        copy.textContent = 'Copied';
+        setTimeout(() => { copy.textContent = 'Copy email address'; }, 2000);
+      }, () => { copy.textContent = 'Couldn\u2019t copy'; });
+    });
+  }
+})();

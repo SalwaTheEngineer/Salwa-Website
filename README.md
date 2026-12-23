@@ -16,18 +16,11 @@ Update these parts in `index.html`:
 - About section text
 - Projects and links
 - Skills list
-- Contact email in `script.js` (`CONTACT_EMAIL`) and `index.html` mailto link
-- Contact form messages are delivered via [FormSubmit](https://formsubmit.co)
+- Quote email address in `script.js` (`CONTACT_EMAIL`) and in the contact section of `index.html`
 
-## Contact form setup
+## Quote form
 
-The contact form sends messages to your inbox through FormSubmit (no backend required).
-
-1. Deploy or open the site and submit the form once with a test message.
-2. Check **Salwashuman78@gmail.com** for a FormSubmit activation email and click the confirmation link.
-3. After that, every form submission goes to your inbox.
-
-To use a different email, update `CONTACT_EMAIL` in `script.js` and the mailto link in `index.html`.
+The "Get a quote" form opens the visitor's email app with a message to SalwaTheEngineer@gmail.com filled in. It needs no backend or outside service.
 
 ## Run locally
 

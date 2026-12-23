@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://salwashuman.com/">
     <meta property="og:title" content="Salwa Shuman | Portfolio">
     <meta property="og:description" content="Salwa Shuman — Software Engineer, Professional UX/UI Designer.">
-    <link rel="stylesheet" href="style.css?v=38">
+    <link rel="stylesheet" href="style.css?v=39">
   </head>
   <body>
     <header class="site-top">
@@ -32,6 +32,7 @@
             I design it, then I build it: robots, apps, websites and games,
             with some animation along the way.
           </p>
+          <a class="hero-quote" href="#contact">Get a quote</a>
           </div>
         <figure class="phone">
           <div class="phone-body">
@@ -291,8 +292,32 @@
           </figure>
         </div>
       </section>
+      <section id="contact" class="work contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get a quote</h2>
+        <div class="contact-grid">
+          <div class="contact-intro">
+            <p class="contact-lead">Need an app or website built, or one you already have redesigned? Tell me about it and I'll email you back with a quote.</p>
+            <p class="contact-or">Or email me directly:</p>
+            <a class="contact-email" href="mailto:SalwaTheEngineer@gmail.com?subject=Quote%20request">SalwaTheEngineer@gmail.com</a>
+            <button type="button" class="contact-copy" hidden>Copy email address</button>
+          </div>
+          <form class="contact-form" novalidate>
+            <fieldset>
+              <legend>What do you need?</legend>
+              <label><input type="checkbox" name="service" value="App development"><span>App development</span></label>
+              <label><input type="checkbox" name="service" value="Website development"><span>Website development</span></label>
+              <label><input type="checkbox" name="service" value="Redesign"><span>Redesign</span></label>
+            </fieldset>
+            <label class="contact-field"><span>Your name</span><input name="name" autocomplete="name"></label>
+            <label class="contact-field"><span>About your project</span><textarea name="details" rows="5" placeholder="What it is, who it's for, and when you need it" required></textarea></label>
+            <p class="contact-error" role="alert" hidden>Please tell me a little about your project.</p>
+            <button type="submit" class="contact-send">Write the email</button>
+            <p class="contact-note" role="status">This opens your email app with everything filled in. You just press send.</p>
+          </form>
+        </div>
+      </section>
     </main>
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
     <script type="importmap">
       {
         "imports": {
