@@ -74,7 +74,7 @@ setLid();
       return;
     }
     const data = new FormData(form);
-    const services = data.getAll('service').join(', ');
+    const services = data.get('service').trim();
     const name = data.get('name').trim();
     const subject = 'Quote request' + (services ? ': ' + services : '');
     const body = 'Hi Salwa,\r\n\r\n'
