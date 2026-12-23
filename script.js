@@ -83,7 +83,7 @@ setLid();
       + (name ? '\r\n\r\n' + name : '');
     window.location.href = 'mailto:' + CONTACT_EMAIL
       + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    note.textContent = 'Press send in your email app to finish. If nothing opened, email me at ' + CONTACT_EMAIL + '.';
+    note.textContent = 'Press send in your email app to finish. If nothing opened, write to ' + CONTACT_EMAIL + '.';
   });
 
   const copy = document.querySelector('.contact-copy');
